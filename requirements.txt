@@ -3,4 +3,4 @@ numpy
 matplotlib
 ipywidgets
 future
-lightgbm==2.3.1
+lightgbm==4.7.0
